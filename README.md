@@ -155,14 +155,6 @@ All entries in this roadmap represent planned portfolio work, not completed repo
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/abdeljalil-elg">
-    <img src="https://github-readme-stats.vercel.app/api?username=abdeljalil-elg&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" width="48%"/>
-  </a>
-  <a href="https://github.com/abdeljalil-elg?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdeljalil-elg&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most-used repository languages" width="48%"/>
-  </a>
-</p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdeljalil-elg&bg_color=0D1729&color=BCD1EA&line=2BDAC8&point=8CA7FF&area=true&area_color=1E6266&hide_border=true&custom_title=Contribution%20Timeline" alt="GitHub contribution activity graph" width="100%"/>
