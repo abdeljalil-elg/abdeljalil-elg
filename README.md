@@ -168,13 +168,23 @@ All entries in this roadmap represent planned portfolio work, not completed repo
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdeljalil-elg&bg_color=0D1729&color=BCD1EA&line=2BDAC8&point=8CA7FF&area=true&area_color=1E6266&hide_border=true&custom_title=Contribution%20Timeline" alt="GitHub contribution activity graph" width="100%"/>
 </p>
 
-<!-- OPTIONAL: enable the included contribution animation workflow, then uncomment the picture below.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution history" src="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
--->
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub contribution animation"
+      src="https://raw.githubusercontent.com/abdeljalil-elg/abdeljalil-elg/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 
 ---
 
